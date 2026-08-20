@@ -7,7 +7,7 @@
     "张传喆",
     "汪桐葳"
   ],
-  "repository_url": "https://github.com/rrrrrt12345/ai-camp-2026-d3-rt-U202412656",
+  "repository_url": "https://github.com/rrrrrt12345/https-github.com-rrrrrt12345-ai-camp-2026-d3-rt-U202412656",
   "run_command": "python analyze.py --prepare --source-rows 150000; python analyze.py",
   "test_command": "python -m unittest discover -s tests -v",
   "report": "report.md",
